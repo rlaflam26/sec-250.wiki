@@ -22,3 +22,14 @@ couldnt ping danniels PC
 
 
 <img width="732" height="467" alt="{0547B1A7-2163-464E-A800-2BC9C2F51853}" src="https://github.com/user-attachments/assets/3d0196ba-8100-455b-9d82-9a61c859baa2" />
+
+
+* people connecting to my website using port 80 will show up in IIS but will not show up in event viewer
+
+* people connecting and failing to connect to the computer will show up in event viewer but what wont show up is who is connecting to my website.
+
+* danniels attemps show up becuase he was the only one connecting to my computer but oddly it showed up as my Ip adress as well, this is becuase he RDP into my computer to do some steps.
+
+* i would think that onesome got into out system and i would try to get them out of the system but cutting the acess to the RDP off or turn on the RDP blocker. 
+
+* i would say about 5 failed login attemps might get me looking a little, someone might have a bigger password and had some typos but after that i would start to investigate what is going on, you shoudlnt be failing that much at you passsword. 
