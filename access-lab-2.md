@@ -19,3 +19,6 @@ deliverable 4
 <img width="922" height="526" alt="{560B5D1D-70CE-47B4-AE59-3D6650C9BE4F}" src="https://github.com/user-attachments/assets/38a8be02-1cbb-4e30-9d1d-e23d01f7643a" />
 
 couldnt ping danniels PC
+
+
+<img width="732" height="467" alt="{0547B1A7-2163-464E-A800-2BC9C2F51853}" src="https://github.com/user-attachments/assets/3d0196ba-8100-455b-9d82-9a61c859baa2" />
