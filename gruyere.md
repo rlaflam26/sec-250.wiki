@@ -12,9 +12,9 @@ opened link in new tab
 1: Which OWASP Top 10 category (or categories) does this fit into? 
 this would be under the injection section 
 2: What kind of impact could this vulnerability have?
-you could go onto any 
+The impact of this vulnerability can cause people to leak their cookie session ID, making it so that a bad actor can go into the account without having to even type in a username or a password.
 3: How would you fix this vulnerability?
-
+a fix that can be used with to prevent this is to use positive server side input validation. 
 
 challenge 2:Reflected XSS
 
@@ -28,11 +28,11 @@ does not exist
 shows live session cookie 
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+This can go under the injection catagory 
 2: What kind of impact could this vulnerability have?
-
+people can put in a an URL and it will show the cookie for the session, again making it so that people can log into an account without needing a password. 
 3:How would you fix this vulnerability?
-
+a fix for this can also having positive server side validation so people cannout put scripts into thier post. 
 
 challenge 3: Stored XSS
 
@@ -41,11 +41,11 @@ challenge 3: Stored XSS
 when logged into account 2 (ry2) the snippet ry1 posted when hovered over shows your live cookie 
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+this can count as injection becuase someone put a script in the snippet for this result 
 2: What kind of impact could this vulnerability have?
-
+people dont even have to click on a link and it will just show the cookie, making it so people can log in without a password or username. 
 3: How would you fix this vulnerability?
-
+using a safer API to keep data and commands seperate. 
 
 challenge 4: Elevation of Privilege
 
@@ -59,11 +59,11 @@ ry1 now has elevated permissions like an admin now
 
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+this falls under broken access control because it elevated ry1 to admin.
 2: What kind of impact could this vulnerability have?
-
+if more people where able to access this page they can just elevate their account to admin.
 3: How would you fix this vulnerability?
-
+make the page have public rescources deny by default.
 challenge 5:cross-Site Script Inclusion
 
 <img width="936" height="254" alt="{0D5A7364-5DB1-4D4D-89F3-75F786AFD5CA}" src="https://github.com/user-attachments/assets/4c78f39e-fb07-44c0-9acc-b7b12e54ca62" />
@@ -75,11 +75,11 @@ ry2 is not an admin so he cannot see the private snips no matter what
 ry1 is an admin and can see 
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+data integrity failure
 2: What kind of impact could this vulnerability have?
-
+people are able to see private snips that are private
 3:  How would you fix this vulnerability?
-
+using digital signatures ti verify software or data is from the expetec source.
 
 challenge 6 Path Traversal (Information Disclosure) 
 
@@ -88,11 +88,11 @@ challenge 6 Path Traversal (Information Disclosure)
 shows the word "cookie!"
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+broken access controll
 2: What kind of impact could this vulnerability have?
-
+you where able to access a page that a normal person cannot access normally. 
 3: How would you fix this vulnerability?
-
+make the page not accessable to the public
 challenge 7  Configuration / Information Disclosure 
 
 <img width="960" height="1044" alt="{6F9B8EE0-2A8C-47A5-B109-78799D83D0F4}" src="https://github.com/user-attachments/assets/a255c303-8d4f-447e-8c36-353c913ac87b" />
@@ -100,11 +100,11 @@ challenge 7  Configuration / Information Disclosure
 data base page 
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+misconfigured security
 2: What kind of impact could this vulnerability have?
-
+you are able to see the information of all account in a database page. 
 3: How would you fix this vulnerability?
-
+make the page only for admins to see and not for the public 
 
 challenge 8:  Code Execution (Template Injection)
 
@@ -113,11 +113,11 @@ challenge 8:  Code Execution (Template Injection)
 after typing in the string of code in the private profile it shows all account information
 
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+injection 
 2: What kind of impact could this vulnerability have?
-
+code was injected to the private snippet in the profile to see all account info 
 3: How would you fix this vulnerability?
-
+input sanitization 
 challenge 9:Denial of Service (Quit the Server)  
 
 <img width="887" height="596" alt="{317C1E45-A699-4F93-9512-50BB19B39DA5}" src="https://github.com/user-attachments/assets/e64b91bd-ec09-47b9-bc25-7a2d2578edbb" />
@@ -127,7 +127,8 @@ challenge 9:Denial of Service (Quit the Server)
 server cannot ever be loaded again and it will boot loop 
  
 1: Which OWASP Top 10 category (or categories) does this fit into? 
-
+insecure desing
 2: What kind of impact could this vulnerability have?
-
+if people where able to elevate to admin they can just delete the website and boot loop it forever 
 3: How would you fix this vulnerability?
+make it so admins cant delete the whole webpage
