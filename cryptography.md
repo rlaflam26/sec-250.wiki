@@ -66,6 +66,9 @@ said it was end of life.
 <img width="626" height="427" alt="{FAC5CB13-F716-4027-9FA5-AB5686D09789}" src="https://github.com/user-attachments/assets/c48fe143-d279-4a33-b269-fbebf033086b" />
 
 Deliverable 15: Show a screenshot of the exchanged files.
+<img width="635" height="174" alt="image" src="https://github.com/user-attachments/assets/9c4d7899-7985-4bce-92a6-08c1b7a9733c" />
 
 
 Deliverable 16: Show a screenshot of the decrypted message!
+
+<img width="920" height="70" alt="image" src="https://github.com/user-attachments/assets/623d46f5-a5ae-46de-bfda-254b361ca079" />
